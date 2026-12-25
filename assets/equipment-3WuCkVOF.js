@@ -1,0 +1,1 @@
+export{t as equipmentModule}from"./equipment-FgRxgxSv.js";

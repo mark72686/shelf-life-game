@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shelf Life</title>
+  <meta name="claude:search" content="Shelf Life, a grocery store tycoon and management game in 3D. Build and stock a supermarket seen from above, order from distributors, set prices, hire a crew, answer what goes wrong and grow from a corner store. Career, Tycoon, Sandbox, scenarios and a weekly challenge. A business simulation in the manner of classic park and theme builders." />
+    <script type="module" crossorigin src="./assets/main-B-4MBhA9.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.core-SJ2OJrt2.js">
+    <link rel="modulepreload" crossorigin href="./assets/settings-D3y_yImI.js">
+    <link rel="modulepreload" crossorigin href="./assets/simRandom-DBTSS4SV.js">
+    <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-C2jMrkui.js">
+    <link rel="modulepreload" crossorigin href="./assets/kit-BII2C-Sd.js">
+    <link rel="modulepreload" crossorigin href="./assets/carts-DBV0nW0g.js">
+    <link rel="modulepreload" crossorigin href="./assets/identity-BYxjjNJ7.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-CpFc2oOI.js">
+    <link rel="modulepreload" crossorigin href="./assets/shell-DRXRwFI7.js">
+    <link rel="modulepreload" crossorigin href="./assets/economyEvents-BExelqzI.js">
+    <link rel="modulepreload" crossorigin href="./assets/dataSource-BKZt6X4c.js">
+    <link rel="modulepreload" crossorigin href="./assets/tooltip-CJGTJSS7.js">
+    <link rel="modulepreload" crossorigin href="./assets/calendarEvents-DznxROtn.js">
+    <link rel="modulepreload" crossorigin href="./assets/layoutEvents-CRrnc97f.js">
+    <link rel="modulepreload" crossorigin href="./assets/outside-B9O5Mm8I.js">
+    <link rel="modulepreload" crossorigin href="./assets/exteriorData-byTfTN3m.js">
+    <link rel="modulepreload" crossorigin href="./assets/people-C5B8bL9L.js">
+    <link rel="modulepreload" crossorigin href="./assets/store_style-vFvUwytc.js">
+    <link rel="modulepreload" crossorigin href="./assets/purchasesEvents-D2-iZiXL.js">
+    <link rel="modulepreload" crossorigin href="./assets/purchaseMechanics-CnDDw-gO.js">
+    <link rel="modulepreload" crossorigin href="./assets/fixtures-DouIorI6.js">
+    <link rel="modulepreload" crossorigin href="./assets/catalog-Bf6OzBxF.js">
+    <link rel="modulepreload" crossorigin href="./assets/RoomEnvironment-DvKkTlPe.js">
+    <link rel="modulepreload" crossorigin href="./assets/services-DE8rrs0Q.js">
+    <link rel="modulepreload" crossorigin href="./assets/fixtureBuilders-D1Esu-Q2.js">
+    <link rel="modulepreload" crossorigin href="./assets/visuals-Cg_LwvHt.js">
+    <link rel="modulepreload" crossorigin href="./assets/planogramFill-dcVZ1nqq.js">
+    <link rel="modulepreload" crossorigin href="./assets/shelfPackagingView-DnyeNTLT.js">
+    <link rel="modulepreload" crossorigin href="./assets/thumbnails-C2QQpQqV.js">
+    <link rel="modulepreload" crossorigin href="./assets/clipboardPanel-CLDgYDy6.js">
+    <link rel="modulepreload" crossorigin href="./assets/startData-DbrtgNkq.js">
+    <link rel="modulepreload" crossorigin href="./assets/renderer-BJGXrgAj.js">
+    <link rel="modulepreload" crossorigin href="./assets/fixtureMeshes-_fheRlUQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/serviceBackline-BqjSOQPw.js">
+    <link rel="modulepreload" crossorigin href="./assets/vehicles-BTwt_L7r.js">
+    <link rel="modulepreload" crossorigin href="./assets/anchors-CZ1N5Bzu.js">
+    <link rel="modulepreload" crossorigin href="./assets/batching-B-XgyQp7.js">
+    <link rel="modulepreload" crossorigin href="./assets/context-BlYcU64K.js">
+    <link rel="modulepreload" crossorigin href="./assets/props-BJ2kMHMj.js">
+    <link rel="modulepreload" crossorigin href="./assets/vehicleLayer-Dg9x8zjn.js">
+    <link rel="modulepreload" crossorigin href="./assets/equipment-FgRxgxSv.js">
+    <link rel="modulepreload" crossorigin href="./assets/generator-p8jcAqXc.js">
+    <link rel="modulepreload" crossorigin href="./assets/fx-CZJT9YX7.js">
+    <link rel="modulepreload" crossorigin href="./assets/lotExterior-9q8xUlPC.js">
+    <link rel="modulepreload" crossorigin href="./assets/marketing-Cr5X7_nc.js">
+    <link rel="modulepreload" crossorigin href="./assets/services-BfCpSqL1.js">
+    <link rel="modulepreload" crossorigin href="./assets/technology-YPKIVN0r.js">
+    <link rel="modulepreload" crossorigin href="./assets/training-afjAvdmZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/PurchasesView-CY_3tgZh.js">
+    <link rel="stylesheet" crossorigin href="./assets/tooltip-DPvR1gP4.css">
+    <link rel="stylesheet" crossorigin href="./assets/store_style-2nBnQTBm.css">
+    <link rel="stylesheet" crossorigin href="./assets/clipboardPanel-DLyZ03mF.css">
+    <link rel="stylesheet" crossorigin href="./assets/startData-DPrWy5kB.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-BWV3EE-b.css">
+  </head>
+  <body>
+    <!-- the player's interface theme before the first paint (Data/UI/settings.json storageKey; the game applies it again from the data) -->
+    <script>try { var t = JSON.parse(localStorage.getItem('shelflife.settings.v1') || '{}'); if (t && t.interface && ['night', 'market', 'steel', 'classic'].indexOf(t.interface.theme) >= 0) document.documentElement.setAttribute('data-theme', t.interface.theme); } catch (e) { /* storage blocked: the default theme */ }</script>
+    <!-- a start that fails says so on the loading screen, in words a player can send on -->
+    <script>(function () { var said = false; function say(m) { var b = document.getElementById('boot'); if (!b || said || !m) return; said = true; var l = b.querySelector('.boot-line'); if (l) l.textContent = 'The store could not open: ' + String(m).slice(0, 160) + '. Reload the page to try again.'; }
+      addEventListener('error', function (e) { say(e.message || (e.target && e.target.src && 'a file did not load')); }, true); addEventListener('unhandledrejection', function (e) { say(e.reason && (e.reason.message || e.reason)); }); })();</script>
+    <div id="app"><canvas id="view"></canvas></div>
+    <!-- the loading screen (kit.css .boot); ui/boot.ts takes it away when the store is built -->
+    <div id="boot" class="boot k-backdrop" role="status" aria-live="polite"><div class="boot-card"><span class="boot-kicker">A grocery tycoon</span><div class="boot-title">Shelf Life</div><div class="boot-bar"><i></i></div><div class="boot-line"><span>Stocking the shelves</span><span>Facing the cans</span><span>Counting the till</span><span>Unlocking the doors</span></div></div></div>
+  </body>
+</html>

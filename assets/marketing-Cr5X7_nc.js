@@ -1,0 +1,1 @@
+import{at as e}from"./three.core-SJ2OJrt2.js";var t={group:`marketing`,kinds:[`cups`],register(t,n){if(n.kind!==`cups`)return;let r=n.points?.[0]??[0,.93,0];for(let i of t.targets(n))t.fx.cups.push({m:new e().makeTranslation(r[0],r[1],r[2]).premultiply(i.matrix)})}};export{t};

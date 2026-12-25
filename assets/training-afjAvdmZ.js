@@ -1,0 +1,1 @@
+import{Xn as e}from"./three.core-SJ2OJrt2.js";var t=new e(0,1,0),n={group:`training`,kinds:[`bubble`],register(n,r){if(r.kind===`bubble`)for(let r of n.store.fixtureFrames(`checkstand`))n.fx.bubbles.push({pos:new e(-.5,2.15,.66).applyAxisAngle(t,r.yaw).add(r.pos),acc:Math.random(),t:-10})}};export{n as t};

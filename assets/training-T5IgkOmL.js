@@ -1,0 +1,1 @@
+export{t as trainingModule}from"./training-afjAvdmZ.js";
